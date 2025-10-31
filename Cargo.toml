@@ -11,11 +11,12 @@ ark-bls12-381 = "0.4"
 ark-serialize = "0.4"
 
 ethers-core = { version = "2" }
-ethers-providers = { version = "2", features = ["ipc", "rustls"] }
+ethers-providers = { version = "2", features = ["ipc"] }
 ethers-contract = { version = "2", features = ["abigen"] }
 ethers-middleware = { version = "2" }
 
 eyre = "0.6"
+color-eyre = "0.6"
 tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
 
 rayon = "1.10"
